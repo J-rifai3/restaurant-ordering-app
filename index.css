@@ -1,0 +1,283 @@
+body {
+    width: 600px;
+    margin: 0 auto;
+    font-family: "Smythe", sans-serif;
+} 
+
+button {
+    cursor: pointer;
+}
+
+/** HEADER */
+
+header {
+    background-image: url('./images/burger-header.jpg');
+    background-size: cover;
+    background-position: bottom -80px right 0;
+    padding: 30px;
+    color: white;
+    font-weight: regular;
+    margin: 0;
+}
+
+.main-header, .main-header-subtitle {
+    margin: 19px 0 19px 25px;
+}
+
+.main-header {
+    font-size: 39px;
+    line-height: 24px;
+}
+
+.main-header-subtitle {
+    font-size: 22.42px;
+    line-height: 14px;
+    margin-bottom: 30px;
+}
+
+
+
+
+/** ITEM CONTAINER */
+
+.item-container {
+    border-bottom: 1px solid #D2D2D2;
+    width: 504px;
+    height: 207px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    
+}
+
+.item-emoji {
+    font-size: 79px;
+    opacity: 0.7;
+}
+
+.item-text-container {
+    display: flex;
+    flex-direction: column;
+    margin: 60px 0 60px 31px;
+}
+
+.item-name {
+    font-size: 28px;
+    margin: 0;
+}
+
+.item-makeup {
+    color: #8B8B8B;
+    font-size: 16px;
+    margin: 9px 0 12px 0;
+}
+
+.item-cost {
+    font-size: 20px;
+    margin: 0;
+}
+
+.add-btn {
+    border: 1.5px solid #DEDEDE;
+    background-color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 32px;
+    font-family: "Inter", sans-serif;
+    font-weight: 200;
+    padding-bottom: 6px;
+    text-align: center;
+    margin-left: auto;
+}
+
+/** ORDER SUMMARY */
+
+.order-summary-title {
+    font-size: 28px;
+    line-height: 17px;
+    text-align: center;
+    margin-top: 45px;
+    margin-bottom: 64px;
+}
+
+.order-summary-items {
+    width: 504px;
+    margin: 0 auto;
+    border-bottom: 2px solid #393333;
+    padding-bottom: 20px;
+    margin-bottom: 15px;
+}
+
+.order-summary-item-container {
+    width: 504px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+
+.order-summary-item {
+    font-size: 28px;
+    margin-right: 10px;
+}
+
+.order-summary-price {
+    font-size: 20px;
+    margin-left: auto;
+}
+
+.total-price-container {
+    width: 504px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+
+.total-price-label {
+    font-size: 28px;
+}
+
+.total-price-amount {
+    font-size: 20px;
+    margin-left: auto;
+}
+
+.remove-btn {
+    font-size: 12px;
+    color: #BBBBBB;
+    background-color: white;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0;
+}
+
+.order-btn {
+    display: block;
+    margin: 55px auto;
+    padding: 18px;
+    width: 504px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    background-color: #16DB99;
+    border: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+
+/** MODAL */
+
+.modal {
+    display: block;
+    position: fixed;
+    z-index: 3;
+    background-color: white;
+    border-radius: 4px;
+    width: 524px;
+    height: 542px;
+    margin: auto;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.modal-header {
+    font-size: 24px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    width: 305px;
+    margin: 46px 0 46px 100px;
+}
+
+.modal-form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+input {
+    border: 1.3px solid #757575;
+    border-radius: 4px;
+    padding: 25px;
+    margin: 0 24px;
+}
+
+input::placeholder {
+    color: #757575;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+}
+
+.pay-btn {
+    padding: 25px 211px;
+    margin: 47px auto;
+    display: block;
+    color: white;
+    background-color: #16DB99;
+    border: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+/** COMPLETED POPUP */
+
+.completed-container {
+    width: 504px;
+    height: 120px;
+    background-color: #ECFDF5;
+    margin: 45px auto 252px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+}
+
+.thank-you-message {
+    font-size: 32px;
+    font-weight: 400;
+    color: #065F46;
+    margin: 0;
+}
+
+.star-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.fa-star {
+    cursor: pointer;
+}
+
+.fa-star:hover {
+    color: yellow;
+}
+
+.fa-solid {
+    color: gold;
+}
+
+
+/** UTILITY */
+
+.hidden {
+    display: none;
+}
+
+.modal-backdrop{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    background-color:rgba(0,0,0,0.2);
+    z-index: 2;
+}
